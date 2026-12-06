@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-protonurl",
+  "version": "0.1.0",
+  "description": "n8n node for protonURL: create, open and track one-time, end-to-end encrypted secret links.",
+  "keywords": [
+    "n8n-community-node-package",
+    "protonurl",
+    "secret",
+    "password",
+    "one-time-link",
+    "encryption"
+  ],
+  "license": "MIT",
+  "homepage": "https://protonurl.com/en/integrations.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everlats/n8n-nodes-protonurl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/everlats/n8n-nodes-protonurl/issues"
+  },
+  "author": {
+    "name": "protonURL",
+    "email": "contact@protonurl.com"
+  },
+  "main": "index.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20.15"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc && node scripts/copy-assets.mjs",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ProtonUrlApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ProtonUrl/ProtonUrl.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "n8n-workflow": "^3.4.2",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

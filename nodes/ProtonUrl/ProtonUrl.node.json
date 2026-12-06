@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-protonurl.protonUrl",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://protonurl.com/api-docs.html" }],
+		"primaryDocumentation": [{ "url": "https://protonurl.com/en/integrations.html" }]
+	}
+}
