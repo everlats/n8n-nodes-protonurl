@@ -1,6 +1,7 @@
-# Publishes to npm with trusted publishing (OIDC): npm checks that the release comes from this
+# Stages the package on npm with trusted publishing (OIDC): npm checks that it comes from this
 # workflow in this repository, with no stored token. The provenance statement required by n8n is
-# generated automatically. Runs when a GitHub release is published.
+# generated automatically. A maintainer then approves the staged version with 2FA
+# (npm stage list / npm stage approve, or on npmjs.com). Runs when a GitHub release is published.
 name: Publish to npm
 
 on:
@@ -20,8 +21,8 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
-      # Trusted publishing requires npm 11.5.1 or later
-      - run: npm install -g npm@latest
+      # Staged publishing requires npm 12
+      - run: npm install -g npm@12
       - run: npm ci --ignore-scripts
       - run: npm test
-      - run: npm publish --provenance --access public
+      - run: npm stage publish --provenance --access public
