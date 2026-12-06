@@ -31,7 +31,7 @@ export class ProtonUrl implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'protonURL',
 		name: 'protonUrl',
-		icon: 'file:protonUrl.svg',
+		icon: { light: 'file:protonUrl.svg', dark: 'file:protonUrl.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
@@ -52,7 +52,7 @@ export class ProtonUrl implements INodeType {
 					{
 						name: 'Create Link',
 						value: 'create',
-						action: 'Create a one-time link',
+						action: 'Create a link that opens once',
 						description: 'Encrypt a text or a file in n8n and get a link that can be opened only once',
 					},
 					{
@@ -372,7 +372,7 @@ export class ProtonUrl implements INodeType {
 					out.push({ json: { error: (error as Error).message }, pairedItem: { item: i } });
 					continue;
 				}
-				if (error instanceof NodeOperationError) throw error;
+				// NodeOperationError renvoie l'erreur d'origine si c'en est déjà une
 				throw new NodeOperationError(this.getNode(), error as Error, { itemIndex: i });
 			}
 		}

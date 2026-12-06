@@ -11,7 +11,7 @@ export class ProtonUrlApi implements ICredentialType {
 
 	displayName = 'protonURL API';
 
-	icon: Icon = 'file:protonUrl.svg';
+	icon: Icon = { light: 'file:protonUrl.svg', dark: 'file:protonUrl.svg' };
 
 	documentationUrl = 'https://protonurl.com/api-docs.html';
 
