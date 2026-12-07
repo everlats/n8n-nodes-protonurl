@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-protonurl",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "n8n node for protonURL: create, open and track one-time, end-to-end encrypted secret links.",
   "keywords": [
     "n8n-community-node-package",
@@ -14,10 +14,10 @@
   "homepage": "https://protonurl.com/en/integrations.html",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/protonurl/n8n-nodes-protonurl.git"
+    "url": "git+https://github.com/protonURL/n8n-nodes-protonurl.git"
   },
   "bugs": {
-    "url": "https://github.com/protonurl/n8n-nodes-protonurl/issues"
+    "url": "https://github.com/protonURL/n8n-nodes-protonurl/issues"
   },
   "author": {
     "name": "protonURL",
