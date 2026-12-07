@@ -14,10 +14,10 @@
   "homepage": "https://protonurl.com/en/integrations.html",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/everlats/n8n-nodes-protonurl.git"
+    "url": "git+https://github.com/protonurl/n8n-nodes-protonurl.git"
   },
   "bugs": {
-    "url": "https://github.com/everlats/n8n-nodes-protonurl/issues"
+    "url": "https://github.com/protonurl/n8n-nodes-protonurl/issues"
   },
   "author": {
     "name": "protonURL",
